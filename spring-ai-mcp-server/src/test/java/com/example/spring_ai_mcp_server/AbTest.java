@@ -9,4 +9,4 @@ public class PromptABTest {
                                             public static void main(String[] a){
                                                     System.out.println(new PromptABTest().test("Tell Jio plan", "You are expert, tell Jio plan with price + validity"));
                                                         }
-                                                        }
+}
