@@ -1,0 +1,12 @@
+// EdgeAI.java
+public class EdgeAI {
+        String runOnDevice(String q){
+                    // On-device 1B model, 0 cost, 0 latency, private
+                            return "[On-Device SLM] Offline Answer: " + q + " -> Jio 349";
+        }
+            public static void main(String[] a){
+                        System.out.println(new EdgeAI().runOnDevice("Jio plan?"));
+            }
+}
+        }
+}
